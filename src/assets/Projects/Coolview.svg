@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    
+    <linearGradient id="tempArea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.0" />
+    </linearGradient>
+    
+    <linearGradient id="voltArea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#facc15" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#facc15" stop-opacity="0.0" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="800" height="450" rx="16" fill="#0f172a" />
+
+  
+  <text x="40" y="42" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold">Telemetría Histórica: Temperatura vs. Voltaje</text>
+  <text x="40" y="64" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">Registro continuo de las últimas 24 horas • Equipo CLR-0492</text>
+
+  
+  <g transform="translate(520, 32)">
+    <line x1="0" y1="8" x2="22" y2="8" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" />
+    <circle cx="11" cy="8" r="4" fill="#38bdf8" />
+    <text x="30" y="12" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Temperatura (°C)</text>
+
+    <line x1="145" y1="8" x2="167" y2="8" stroke="#facc15" stroke-width="3" stroke-linecap="round" />
+    <circle cx="156" cy="8" r="4" fill="#facc15" />
+    <text x="175" y="12" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Voltaje (V)</text>
+  </g>
+
+  
+  
+  <line x1="80" y1="100" x2="720" y2="100" stroke="#1e293b" stroke-width="1.5" />
+  <text x="68" y="104" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="11" text-anchor="end">10 °C</text>
+  <text x="732" y="104" fill="#facc15" font-family="system-ui, sans-serif" font-size="11" text-anchor="start">130 V</text>
+
+  
+  <line x1="80" y1="165" x2="720" y2="165" stroke="#1e293b" stroke-width="1.5" />
+  <text x="68" y="169" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="11" text-anchor="end">7.5 °C</text>
+  <text x="732" y="169" fill="#facc15" font-family="system-ui, sans-serif" font-size="11" text-anchor="start">125 V</text>
+
+  
+  <line x1="80" y1="230" x2="720" y2="230" stroke="#1e293b" stroke-width="1.5" />
+  <text x="68" y="234" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="11" text-anchor="end">5.0 °C</text>
+  <text x="732" y="234" fill="#facc15" font-family="system-ui, sans-serif" font-size="11" text-anchor="start">120 V</text>
+
+  
+  <line x1="80" y1="295" x2="720" y2="295" stroke="#1e293b" stroke-width="1.5" />
+  <text x="68" y="299" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="11" text-anchor="end">2.5 °C</text>
+  <text x="732" y="299" fill="#facc15" font-family="system-ui, sans-serif" font-size="11" text-anchor="start">115 V</text>
+
+  
+  <line x1="80" y1="360" x2="720" y2="360" stroke="#334155" stroke-width="2" />
+  <text x="68" y="364" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="11" text-anchor="end">0 °C</text>
+  <text x="732" y="364" fill="#facc15" font-family="system-ui, sans-serif" font-size="11" text-anchor="start">110 V</text>
+
+  
+  <text x="80" y="388" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">00:00</text>
+  <text x="186" y="388" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">04:00</text>
+  <text x="293" y="388" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">08:00</text>
+  <text x="400" y="388" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">12:00</text>
+  <text x="506" y="388" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">16:00</text>
+  <text x="613" y="388" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">20:00</text>
+  <text x="720" y="388" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">23:59</text>
+
+  
+  <polygon points="80,220 186,210 293,235 400,260 506,225 613,215 720,220 720,360 80,360" fill="url(#voltArea)" />
+
+  
+  <polygon points="80,295 186,310 293,285 400,215 506,275 613,290 720,300 720,360 80,360" fill="url(#tempArea)" />
+
+  
+  <polyline fill="none" stroke="#facc15" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" points="80,220 186,210 293,235 400,260 506,225 613,215 720,220" />
+
+  
+  <circle cx="80" cy="220" r="4.5" fill="#0f172a" stroke="#facc15" stroke-width="2.5" />
+  <circle cx="186" cy="210" r="4.5" fill="#0f172a" stroke="#facc15" stroke-width="2.5" />
+  <circle cx="293" cy="235" r="4.5" fill="#0f172a" stroke="#facc15" stroke-width="2.5" />
+  <circle cx="400" cy="260" r="4.5" fill="#0f172a" stroke="#facc15" stroke-width="2.5" />
+  <circle cx="506" cy="225" r="4.5" fill="#0f172a" stroke="#facc15" stroke-width="2.5" />
+  <circle cx="613" cy="215" r="4.5" fill="#0f172a" stroke="#facc15" stroke-width="2.5" />
+  <circle cx="720" cy="220" r="4.5" fill="#0f172a" stroke="#facc15" stroke-width="2.5" />
+
+  
+  <polyline fill="none" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" points="80,295 186,310 293,285 400,215 506,275 613,290 720,300" />
+
+  
+  <circle cx="80" cy="295" r="4.5" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5" />
+  <circle cx="186" cy="310" r="4.5" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5" />
+  <circle cx="293" cy="285" r="4.5" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5" />
+  <circle cx="400" cy="215" r="5.5" fill="#38bdf8" stroke="#ffffff" stroke-width="2" />
+  <circle cx="506" cy="275" r="4.5" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5" />
+  <circle cx="613" cy="290" r="4.5" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5" />
+  <circle cx="720" cy="300" r="4.5" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5" />
+
+  
+  <line x1="400" y1="100" x2="400" y2="360" stroke="#475569" stroke-width="1" stroke-dasharray="4 4" />
+  <rect x="335" y="130" width="130" height="58" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1" />
+  <text x="347" y="148" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">12:00 hrs (Apertura)</text>
+  <text x="347" y="164" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">Temp: 5.6 °C</text>
+  <text x="347" y="179" fill="#facc15" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">Voltaje: 117.7 V</text>
+</svg>

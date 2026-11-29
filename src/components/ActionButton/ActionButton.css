@@ -1,0 +1,66 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--gutter-sm);
+  font-family: var(--font-label);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  transition:
+    transform var(--duration-state) var(--ease-standard),
+    background-color var(--duration-state) var(--ease-standard),
+    opacity var(--duration-state) var(--ease-standard);
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+.btn--primary {
+  padding: 10px var(--gutter-lg);
+  border-radius: var(--radius-full);
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.btn--primary:hover {
+  opacity: 0.9;
+}
+
+.btn--secondary {
+  padding: 12px var(--gutter-lg);
+  border-radius: var(--radius-full);
+  background-color: var(--color-surface-container-low);
+  color: var(--color-on-surface);
+  border: 1px solid var(--color-outline-variant);
+}
+
+.btn--secondary:hover {
+  background-color: var(--color-surface-container);
+}
+
+.btn--icon {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-radius: var(--radius-full);
+  background-color: var(--color-surface-container-low);
+  color: var(--color-on-surface);
+  border: 1px solid var(--color-outline-variant);
+}
+
+.btn--icon:hover {
+  background-color: var(--color-surface-container);
+}
+
+.btn__icon {
+  font-size: 20px;
+}
+
+.btn--icon .btn__icon {
+  font-size: 20px;
+}

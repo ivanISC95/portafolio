@@ -1,0 +1,156 @@
+.experience {
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+.experience__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gutter-lg);
+}
+
+.experience-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gutter-lg);
+  padding: var(--gutter-xl);
+  border-radius: var(--radius-xl);
+  background-color: var(--color-surface-container-lowest);
+  border: 1px solid var(--color-outline-variant);
+  box-shadow: var(--shadow-sm);
+}
+
+html.dark .experience-card {
+  background-color: var(--color-surface-container);
+}
+
+.experience-card__header {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--gutter-md);
+}
+
+.experience-card__role {
+  font-family: var(--font-headline);
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: -0.2px;
+  font-weight: 600;
+  color: var(--color-on-surface);
+}
+
+.experience-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--gutter-sm);
+  margin-top: var(--gutter-xs);
+  font-family: var(--font-label);
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.experience-card__location {
+  color: var(--color-on-surface-variant);
+  font-weight: 400;
+}
+
+.experience-card__period-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--gutter-sm);
+}
+
+.experience-card__badge {
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-secondary-container);
+  color: var(--color-on-secondary-container);
+  border: 1px solid var(--color-secondary-border);
+  font-family: var(--font-label);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+}
+
+.experience-card__period {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  color: var(--color-on-surface-variant);
+  font-variant-numeric: tabular-nums;
+}
+
+.experience-card__summary {
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 24px;
+  color: var(--color-on-surface-variant);
+  max-width: 72ch;
+}
+
+.experience-card__achievements {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--gutter-sm);
+}
+
+.experience-card__achievement {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--gutter-sm);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 24px;
+  color: var(--color-on-surface-variant);
+}
+
+.experience-card__bullet {
+  font-size: 18px;
+  color: var(--color-secondary);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.experience-card__stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gutter-sm);
+  padding-top: var(--gutter-md);
+  border-top: 1px solid var(--color-outline-subtle);
+}
+
+.experience-card__tag {
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-surface-container-low);
+  color: var(--color-on-surface);
+  border: 1px solid var(--color-outline-subtle);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+}
+
+html.dark .experience-card__tag {
+  background-color: var(--color-surface-container-high);
+}
+
+@media (min-width: 768px) {
+  .experience {
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+
+  .experience-card__header {
+    flex-direction: row;
+    align-items: center;
+  }
+}
